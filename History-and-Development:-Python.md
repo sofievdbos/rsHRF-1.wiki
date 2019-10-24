@@ -1,7 +1,7 @@
 📅 GitHub Commit History: Python  
 ----
 ✏️ LAST UPDATED ON: <i>Oct 23, 2019</i><br><br>
-💻 CODE, 📖 DOCUMENTATION/DEMO, and 🏷 LICENSE
+💻 CODE, 📖 DOCUMENTATION/DEMO, and 🔑 LICENSE
 
 Files with:
 
@@ -17,7 +17,7 @@ Files with:
 <br>
 
 ```diff
-+  💻 CODE: Python + BIDS-App
++  💻 CODE: Python + BIDS-App; 🔑 LICENSE
 ``` 
 
 <b>Google Summer of Code (GSoC) 2018:</b> 
