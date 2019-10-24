@@ -13,7 +13,7 @@ Files with:
          
 ### 2018:  
 
-<details><summary><a href="" title="Python + BIDS-App"><i>Jan 1, 2018 – Aug 14, 2018</i></a> 💻📖</summary>
+<details><summary><a href="" title="Python + BIDS-App"><i>Jan 1, 2018 – Aug 14, 2018</i></a> 💻📖🔑</summary>
 <br>
 
 ```diff
